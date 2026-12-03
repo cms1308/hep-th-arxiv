@@ -1,0 +1,287 @@
+{
+ "date": "2026-12-03",
+ "source": "list/new",
+ "count": 40,
+ "papers": [
+  {
+   "id": "2612.02561",
+   "title": "A supergravity perspective on radial cutoff in $\\mathrm{AdS}_3$",
+   "authors": "Lucas S. Sousa",
+   "categories": "hep-th",
+   "abstract": "We investigate the double T-dual of R-R supported $\\overline{\\mathrm{AdS}}_3$ within the fundamental domain of T-duality, enclosed by the self-dual radius $r_*=L$. Since the dilaton diverges at $r=0$, we introduce bound-state strings to regularize the background. We find that the resulting background admits two alternative constructions, either by introducing a constant field $|B_2|=b$ and performing a double T-duality along $\\overline{\\mathrm{AdS}_3}$, or by applying a TsT directly to $\\mathrm{AdS}_3$ with parameter $\\eta =b$. This provides a new perspective on TsT deformations, highlighting the distinct responses of pure NS-NS and R-R supported backgrounds to the same transformation. The resulting geometry interpolates between two asymptotically $\\mathrm{AdS}_3$ related by double T-duality, with the self-dual radius acting as a natural holographic cutoff. It exhibits Generalized Conformal Symmetry (GCS), which leads to the trace relation $T^\\mu_{\\;\\mu}=-2\\eta\\mathcal{O}_\\eta$ for the energy-momentum tensor. Imposing mixed boundary conditions on the fields at the cutoff preserves a Virasoro $\\times$ Virasoro Asymptotic Symmetry Group (ASG), with central charge $c=\\frac{3L}{G}$. In addition to these supergravity features, the leading contribution to the dual operator $\\mathcal{O}$ exhibits key properties characteristic of the $\\mathrm{T\\bar T}$ deformation: it is irrelevant with mass dimension $[\\mathcal{O}]=4$, preserves supersymmetry, integrability and is non-local near the cutoff scale. Our results offer a supergravity perspective on the connection between TsT transformations, $\\mathrm{T\\bar T}$ and its single-trace variant, and holographic cutoffs."
+  },
+  {
+   "id": "2612.02565",
+   "title": "A KSW Bound on Quantum Field Theory in de Sitter",
+   "authors": "Dong-Gang Wang",
+   "categories": "hep-th",
+   "abstract": "Quantum field theory in de Sitter spacetime plays a central role in modern studies of theoretical cosmology. It is normally formulated in terms of a field-theoretic wavefunctional in the fixed background, with dynamical gravity turned off. In this paper, we will investigate how this QFT wavefunction is deduced from the gravitational path integral, and reexamine the assumptions underlying the Hartle-Hawking prescription for Euclidean state preparation. Focusing on a simple case study, we will derive an analytic description of the corresponding no-boundary instanton. Counterintuitively, even in the spectator limit where the vacuum energy is much more dominant than the energy of quantum fields, the small but complex corrections to the de Sitter metric can lead to non-negligible consequences. Applying the Kontsevich-Segal-Witten (KSW) criterion, we find a new bound on the size of the zero-mode and the duration of de Sitter expansion. Our result shows that gravitational backreactions kick in much earlier than expected and an infinitely long Hartle-Hawking saddle may not be allowed."
+  },
+  {
+   "id": "2612.02568",
+   "title": "The Magnetic Weak Gravity Conjecture from the Gravitational Path Integral",
+   "authors": "Aidan Herderschee , Grant N. Remmen",
+   "categories": "hep-th, gr-qc, hep-ph",
+   "abstract": "We derive the magnetic Weak Gravity Conjecture (WGC) in four-dimensional Einstein-Maxwell theory from a positivity constraint on the finite-region gravitational path integral (GPI). This constraint follows if the GPI computes ensemble moments of positive semidefinite observables, such as state norms. Alternatively, the same constraint follows from requiring two particular states prepared by the GPI to have positive norm. At weak coupling, we construct boundary conditions for which pure Einstein-Maxwell theory violates this constraint by an exponentially large factor. We show that avoiding this violation requires Einstein-Maxwell theory to break down at a scale of order $e M_{\\rm Pl}$ or below. Magnetic monopoles restore positivity only if they obey the magnetic WGC with unit charge."
+  },
+  {
+   "id": "2612.02570",
+   "title": "Asymptotic Generalized Symmetries",
+   "authors": "T. Daniel Brennan , Michele Del Zotto , Jaipratap Singh Grewal , Andrea Grigoletto , Giorgio Pizzolo",
+   "categories": "hep-th, gr-qc, hep-ph",
+   "abstract": "In this paper we investigate the relationship between asymptotic and generalized symmetries. In the case of electrodynamics, we show that the infrared triangle relating asymptotic symmetries, soft photon theorems and electromagnetic memory is a consequence of the spontaneously broken one-form symmetries whose massless Goldstone bosons are the photons. Based on this analysis, we introduce generalized memories for pairs of dual symmetries with a mixed 't Hooft anomaly. We then turn to axion-electrodynamics and we show that the non-invertible symmetries of axion-electromagnetism become invertible symmetries at asymptotic infinity and derive corresponding soft theorems. In particular, we show that the double soft theorems detect the non-invertible nature of the symmetries of this model."
+  },
+  {
+   "id": "2612.02572",
+   "title": "Warped Celestial Holography",
+   "authors": "Dmitry S. Ageev , Anna S. Bernakevich",
+   "categories": "hep-th",
+   "abstract": "Celestial holography reformulates flat-space scattering in a basis adapted to the conformal action of the Lorentz group. We develop a warped celestial representation of massive scalar states in four-dimensional Minkowski spacetime by retaining one chiral primary coordinate while diagonalizing the opposite Cartan generator in close analogy with the Virasoro--$U(1)$ organization of WCFTs. We formulate the scalar boundary value problem on hyperbolic slices with fixed-charge Dirichlet sources and extend it to geometries with chiral boundary data of the Compère--Song--Strominger type. The associated warped conformal-primary wavefunctions are obtained independently through boundary reconstruction and a one-sided Cartan transform of ordinary celestial wavefunctions. We adapt the Arefeva--Faddeev--Slavnov scattering formalism to warped celestial boundary data and compute the leading near-threshold three- and four-point decay amplitudes. We further establish a correspondence between warped celestial holography and the $H_3^+$ Wess--Zumino--Witten minisuperspace, relating physical wavefunctions, boundary reflection operators, and near-threshold scattering amplitudes to established structures of noncompact WZW representation theory. This correspondence provides a new framework for computing and organizing massive celestial amplitudes using WZW minisuperspace correlation functions and noncompact recoupling theory."
+  },
+  {
+   "id": "2612.02575",
+   "title": "Bubble nucleation at the horizon: CDL done doubly well",
+   "authors": "Thibaut Coudarchet , Ben Freivogel , Bjoern Hassfeld , Arthur Hebecker",
+   "categories": "hep-th, gr-qc",
+   "abstract": "For gravity-dominated vacuum decays of de Sitter (dS) space, a direct geometric interpretation of the Coleman-De Luccia transition fails to explain how bubbles of new vacuum can locally form at late times in an exponentially large dS universe. We develop a Hamiltonian description in which bubbles nucleate at points and grow off shell to the parent Hubble radius, where they go on shell and expand classically. Although infinitely many derivatives become important near the horizon, we succeed in solving the Wheeler-DeWitt equation also in that region, finding a non-zero probability current across the horizon."
+  },
+  {
+   "id": "2612.02579",
+   "title": "Non-Lorentzian Regimes in the AdS/CFT Correspondence",
+   "authors": "Stefano Baiguera , Troels Harmark , Yang Lei , Dawid Maskalaniec , Ziqi Yan",
+   "categories": "hep-th",
+   "abstract": "We analyze near-BPS regimes of the AdS/CFT correspondence and show how non-Lorentzian geometry naturally arises. This is related to the BPS nature of the Maldacena limit. In particular, the 10D target space geometry near the conformal boundary in the classical gravity regime is described by a 3-brane generalization of the Newton-Cartan formalism. We analyze the non-Lorentzian behavior of supergravity in this far zone using Sen's IIB action motivated by string field theory. On the Poincaré patch, sending static probe D3-branes to the conformal boundary keeps the near-BPS excitations, captured by $\\mathcal{N}=4$ super Yang-Mills. On global AdS, in contrast, static probe D3-branes develop a confining potential close to the conformal boundary. This confining potential is compensated by turning on brane rotation on the 5-sphere. The gapless modes are captured by Spin Matrix Theories that are non-relativistic quantum mechanical systems describing near-BPS corners of $\\mathcal{N} = 4$ super Yang-Mills on a 3-sphere."
+  },
+  {
+   "id": "2612.02581",
+   "title": "Relative entropy of mixtures of excited states in conformal field theory",
+   "authors": "Nima Lashkari , Jignesh Mohanty , Bowen Shi , Yuntai Song , Zhencheng Wang",
+   "categories": "hep-th, quant-ph",
+   "abstract": "We compute the universal terms in the relative entropy of mixtures of energy eigenstates in 2d Conformal Field Theory (CFT) on a circle, in both the small and large interval limits. For small intervals, relative entropy is governed by differences of probability-averaged expectation values of primaries. For intervals approaching the whole circle, it approaches classical relative entropy, with a leading deficit controlled by transition OPE coefficients and an explicit universal function of the component probabilities. For compact-boson vertex states with unit squared charge difference, by mapping the problem to free fermions, we compute the binary mixture relative entropy for every interval size and mixing probability. In this solution, as the weight of the second state tends to zero, the relative entropy vanishes quadratically for intervals shorter than half the circle. For longer intervals, the leading exponent equals the ratio of the circumference to the interval length. The modular spectral tail motivates a conjecture that, in general CFTs, this exponent survives for mixtures of vacuum and primaries. We test our perturbative analytic results against numerics for the compact free boson and Ising CFTs. We discuss how the expectation value and transition data determine two distinct contributions to coherent information loss in utilizing CFT as an approximate quantum error correction code."
+  },
+  {
+   "id": "2612.02591",
+   "title": "Flux Quantization of the Complete Massive Type IIA Hierarchy from M-Theory",
+   "authors": "Nikita Golub , Hisham Sati , Urs Schreiber",
+   "categories": "hep-th, math-ph, math.KT",
+   "abstract": "Type IIA brane charges are widely held to be quantized in twisted K-theory, which, however, misses the string and dual-dilaton charges and the infinite Borcherds hierarchy of higher fluxes and generalized symmetries. We show that reducing cohomotopically flux-quantized 11D supergravity on a minimal family of small M-circles yields a nonabelian cohomology theory whose rational structure is exactly the IIA Borcherds hierarchy, with a natural massive deformation. It is a cobordism theory of D6-branes/KK-monopoles that refines twisted K-theory and agrees with it on rational D-brane charges."
+  },
+  {
+   "id": "2612.02592",
+   "title": "Topology Change and Black Hole Interior Volume in Penington--Witten Gauge",
+   "authors": "Masamichi Miyaji , Kotaro Shinmyo , Shunta Takahashi , Yusuke Taki",
+   "categories": "hep-th",
+   "abstract": "We study the effects of topology change on black hole interiors by constructing an isometric map from the boundary thermal states to the bulk Hilbert space using the Penington--Witten (PW) gauge. In a spacetime with topology change, different spatial slices can represent the same physical state, even when their topologies differ. Infinitely many such choices of slice must be accounted for when constructing the bulk resolution of identity and bulk observables. The PW timeslice is relevant since it has the minimal total length among the admissible geodesic candidates, removing the above gauge redundancies and allowing us to construct the bulk resolution of identity. We compute the conditioned wavefunctions through genus one using the Weil--Petersson volume of the region in moduli space where the chosen timeslice is minimal. Once a PW timeslice is selected, we define the interior volume as the length $L_{\\mathrm{con}}$ of its open component, which joins the asymptotic boundaries. In the leading boundary WKB approximation, the disk contribution is $T$. In this approximation, the time-averaged length through genus one at large microcanonical energy $E$ and late times is \\begin{align*} \\overline{\\langle L_{\\mathrm{con}}\\rangle}&=T-\\frac{e^{-2S_0}}{30E}T^5, \\end{align*} where $T:=2\\sqrt{E}\\,t-\\log(4E)$ is the renormalized semiclassical interior volume, and the overline for time-average on rapid oscillations. This result implies that the effects of topology change become significant at $t=O(e^{S_0/2})$, well before the Heisenberg time $T_{\\mathrm H}=O(e^{S_0})$. The $T^5$ dependence differs from the $T^3$ correction obtained from the boundary Krylov state complexity, suggesting a correspondence with novel probe for late time chaotic dynamics."
+  },
+  {
+   "id": "2612.02600",
+   "title": "Pushing the boundaries: new MSW invariants for compact Calabi-Yau threefolds",
+   "authors": "Sergei Alexandrov , Soheyla Feyzbakhsh , Albrecht Klemm , Boris Pioline , Thorsten Schimannek , for the CYCLOPS collaboration",
+   "categories": "hep-th, math.AG",
+   "abstract": "We announce a series of new explicit results on enumerative invariants of compact Calabi--Yau threefolds, including Gopakumar-Vafa, Pandharipande-Thomas and Donaldson-Thomas invariants. Our main target are rank 0 Donaldson-Thomas invariants, also called D4-D2-D0 indices or MSW invariants, which are expected to have precise mock modular properties, as a consequence of S-duality in string theory. We confirm these predictions on several examples of one-parameter CY threefolds at an unprecedented level of detail. Our method exploits an intricate set of rigorous wall-crossing relations between these invariants, as in previous works by the authors, with a number of significant extensions made possible by combining human expertise with publicly available AI models. In view of the strain induced by powerful AI models on the standard workflow in theoretical and mathematical physics, we adopt an unconventional way of communicating research by providing a condensed preview of some of our results in the present paper, referring to several companion drafts available in a Git repository, along with accompanying data and code. Although these drafts are not ready for publication yet, we have cross-checked all the claims. Along with this preview, we are setting up a new collaboration of physicists and mathematicians, called CYCLOPS, centered on the enumerative invariants of compact Calabi--Yau threefolds. Further results from the collaboration will be available on the same repository and released as standard scientific publications in due time."
+  },
+  {
+   "id": "2612.02604",
+   "title": "Worldsheet TFTs Near Spacetime Singularities",
+   "authors": "Yaron Oz , Yoav Zigdon",
+   "categories": "hep-th, gr-qc, math-ph",
+   "abstract": "Many exact string backgrounds described by gauged WZW models have spacetime singularities that arise when the gauge fields are eliminated at loci where their mass matrix degenerates. Keeping the gauge fields, we give a consistent description of the stabilizer degrees of freedom at the singular locus. When the degeneracy is caused by an unbroken gauge symmetry $K$, the action restricted to fluctuations along $K$ is exactly that of a $K/K$ gauged WZW model, whose term linear in the fluctuation is a BF theory of rank $\\dim K$. This restriction is a consistent classical truncation: every solution of the $K/K$ model solves the full gauged WZW equations. The BF coupling persists in the full fluctuation expansion. The number of independent zero modes of the mass matrix can exceed $\\dim K$: the additional, accidental zero modes require null directions transverse to the gauged algebra, can be chiral and need not have BF form. These results extend to all anomaly-free asymmetric gaugings for which the invariant form is nondegenerate on the gauged algebra and on the stabilizer, including axial ones and the Nappi--Witten CFT. We also relate the degeneracy to poles and curvature singularities of the target space."
+  },
+  {
+   "id": "2612.02611",
+   "title": "Temperley-Lieb and Fusion",
+   "authors": "Marius de Leeuw , Tommaso Franzini , Adolfo Holguin , Vera Posch",
+   "categories": "hep-th, math-ph",
+   "abstract": "In this paper we study the fusion properties of integrable models related to Temperley-Lieb algebras. These models are closely related to the XXZ model, although they do not necessarily admit a local description in terms of spins. Temperley-Lieb models arise under very general assumptions from anyonic spin chains based on fusion categories. We review the fusion procedure of R-matrices from a diagrammatic perspective and apply it to R-matrices built from fusion categories. This allows us to generate families of integrable anyonic spin chains analogous to higher spin XXZ chains."
+  },
+  {
+   "id": "2612.02614",
+   "title": "Non-Invertible Symmetry in the Soft Limit",
+   "authors": "Jonah Berean-Dutcher , Nathan Castet , Julio Parra-Martinez",
+   "categories": "hep-th",
+   "abstract": "We derive soft theorems for axions and photons in four-dimensional axion-Maxwell theory from the anomalous Ward identities of the axion-shift and electric one-form currents, which are associated with non-invertible symmetry operators. In the presence of a heavy dynamical monopole that also carries electric charge (a dyon), the resulting soft axion theorem contains a covariant derivative of the hard amplitude with respect to the electromagnetic $\\theta$ angle, or, equivalently, the vacuum expectation value of the axion. Through the $\\theta$ dependence of the dyon's electric charge, soft axion emission probes the Witten effect, the same response induced by moving the non-invertible axion-shift symmetry operator across an 't Hooft line. We also derive a soft photon theorem, which describes the conversion of a hard photon into an axion, and vice versa, with the soft photon playing the role of the external electromagnetic field in the Primakoff effect."
+  },
+  {
+   "id": "2612.02639",
+   "title": "Thermal Winding and Charge Selection in Surface-Defect Rényi Entropy",
+   "authors": "Chen-Te Ma",
+   "categories": "hep-th",
+   "abstract": "A surface defect can change how entanglement grows with the ball's radius. We join copies across the ball to calculate a supersymmetric Rényi entropy. In a solvable model at three copies, splitting the source equally between two rotations gives five-sixths of the one-charge logarithmic coefficient, as symmetry predicts. Gravity represents the interacting surface by a brane. For equal sources and no imposed scalar pole, a finite deformation of the straight brane lowers its real action at three copies. Small bosonic deformations first lower it at quadratic order at eight copies. The interacting three-copy coefficient remains open."
+  },
+  {
+   "id": "2612.02647",
+   "title": "$\\mathcal{N}=2$ Instantons at Large $N$",
+   "authors": "M. Billo , L. De Lillo , M. Frau , F. Galvagno , A. Lerda , P. Vallarino",
+   "categories": "hep-th",
+   "abstract": "We study instanton contributions to integrated correlators in the $\\mathcal{N}=2$ superconformal $\\mathrm{Sp}(N)$ gauge theory with one antisymmetric and four fundamental hypermultiplets, realized on a stack of $N$ D3-branes probing a D7/O7 background. In the large-$N$ limit at fixed Yang-Mills coupling, exact $\\mathrm{SL}(2,\\mathbb{Z})$-covariant expressions for these observables have been conjectured. Testing these predictions in the non-perturbative sector requires a precise definition of the four-dimensional instanton partition function. Using the D-brane realization, we show that the instanton partition function obtained from the standard ADHM construction contains an additional eight-dimensional contribution from D-instantons bound to the D7-branes. We identify this contribution with the D-instanton partition function in the absence of D3-branes, thereby obtaining an explicit prescription for subtracting it at any instanton number. Applying this prescription, we compute the non-perturbative contributions to the integrated correlators at leading order in $1/N$ through five instantons, finding perfect agreement with the modular predictions. For correlators involving the antisymmetric hypermultiplet mass or the squashing parameter, we further verify the two-instanton contributions at orders $N^{-1/2}$ and $N^{-3/2}$, using a large-$N$ method that extends the one developed for $\\mathcal{N}=2^*$ SYM. These results provide the first precise large-$N$ instanton computations in an $\\mathcal{N}=2$ gauge theory with flavor degrees of freedom."
+  },
+  {
+   "id": "2612.02695",
+   "title": "$O(R^2)$ Contributions to Euclidean Correlation Functions in Quantum Gravity",
+   "authors": "Jack Laiho , Kenny Ratliff",
+   "categories": "hep-th, hep-lat",
+   "abstract": "We calculate Euclidean correlation functions through partial NNLO in the low energy effective theory of gravity, focusing on insertions of $O(R^2)$ operators. We show that all such operator insertions in our correlation functions vanish at this order in pure gravity, but they do not all vanish when one or more minimally coupled scalar fields is added to the theory. We discuss how lattice gravity calculations, when combined with our results, might be used to determine the coefficient of the $\\sqrt{-g}R^2$ operator in the low energy effective theory."
+  },
+  {
+   "id": "2612.02879",
+   "title": "Scale separation as a stability condition under a positive vacuum energy",
+   "authors": "Min-Seok Seo",
+   "categories": "hep-th, gr-qc, hep-ph",
+   "abstract": "In string model where a modulus slowly rolls down a positive potential, scale separation between the tower mass scale and the IR cutoff (Hubble parameter) provides a stability condition of the background. This arises from the fact that both the tower mass scale and the IR cutoff vary with the modulus, thus time. If the tower mass scale decreases faster than the IR cutoff as the modulus increases in time, scale separation will eventually break down, indicating that the background is unstable. In this case, the lifetime of the unstable background is enhanced compared to the prediction of the trans-Planckian censorship conjecture by a factor of $1/\\sqrt{\\epsilon_H}$, where $\\epsilon_H$ is a slow-roll parameter. We also note that the AdS distance conjecture applies to the stable background with respect to scale separation, and the instability condition is more or less consistent with that used to support the dS swampland conjecture, which combines the distance conjecture with the covariant entropy bound."
+  },
+  {
+   "id": "2612.02882",
+   "title": "Exact chiral nuclear waffle phase in dense QCD",
+   "authors": "Fabrizio Canfora , Marcela Lagos , Aldo Vera",
+   "categories": "hep-th, astro-ph.HE, hep-ph, nucl-th",
+   "abstract": "We construct the first analytic examples of the baryonic waffle phase in Chiral Perturbation Theory. With an Euler-angle ansatz in the $SU(2)$ Non-Linear Sigma Model at finite baryon density, the field equations reduce to a first-order BPS system. A holomorphic superfluid wave function sets the transverse profile, forming a layer with localized density minima whose vorticity fixes the baryon charge. Solvability persists under an isospin chemical potential and electric field, while subleading chiral terms lift the waffle-lasagna degeneracy, enabling agreement with nuclear pasta simulations."
+  },
+  {
+   "id": "2612.02920",
+   "title": "Iterative Solution of the Reissner-Nordström Metric to All Orders",
+   "authors": "Xinguang Chen , Kanghoon Lee",
+   "categories": "hep-th, gr-qc",
+   "abstract": "Applying quantum field theory methods to Einstein-Maxwell theory, we derive the Reissner-Nordström metric order by order in Newton's constant. Iterating the recursion from the Einstein and Maxwell equations, we derive the known metric in harmonic gauge to all orders. The electromagnetic field acts as an extended source at every order. We discuss the relation between the convergence radius of the series solution and the location of the horizon, including the extremal and super-extremal cases, and the restoration of the exact metric via Borel summation."
+  },
+  {
+   "id": "2612.02945",
+   "title": "Rigorous bounds on transport for hydrodynamic models",
+   "authors": "Alexandre Serantes",
+   "categories": "hep-th, hep-ph, nucl-th",
+   "abstract": "Hydrodynamic models are classical field theories in Minkowski space with a finite number of local degrees of freedom, finite-order local equations of motion, and a hydrodynamic regime in the infrared. Prominent examples are Müller-Israel-Stewart (MIS) and Bemfica-Disconzi-Noronha-Kovtun (BDNK) theory, both motivated by the search for a causal and stable formulation of relativistic dissipative hydrodynamics. In linear response around homogeneous and isotropic thermal equilibrium, the modes $\\omega(k)$ in each channel are the roots of a polynomial spectral curve $P(\\omega,k)$. Building on a determinantal representation theorem of Knese, we show that all roots obey the covariant stability condition $\\mathrm{Im}~\\omega(k)\\leq\\lvert\\mathrm{Im}~k\\rvert$ for every complex $k$ if and only if $P(\\omega,k)$ is the spectral curve of a dissipative symmetric-hyperbolic system whose characteristic speeds are bounded in magnitude by the speed of light. Using this representation, we derive rigorous two-sided bounds on diffusivities and sound attenuation. We also obtain lower bounds on the radius of convergence of the small-momentum expansion for a single hydrodynamic mode and for each branch of a sound pair. Each bound admits a closed-form version in terms of the front speed, the hydrodynamic speeds, and the nonhydrodynamic frequencies at zero momentum. Our bounds do not assume a purely relaxational spectrum, nor even a normal relaxation operator. For some of the upper bounds on diffusivities and sound attenuation, saturation by a mode slower than the front speed forces a sector of the symmetric-hyperbolic realization to decouple and fixes it completely, and with it the mode's dispersion relation at all momenta. For a single diffusive mode, this selects Maxwell-Cattaneo dynamics."
+  },
+  {
+   "id": "2612.03172",
+   "title": "The black hole/string transition in charged and extremal 2D black holes",
+   "authors": "Lorenzo Toni",
+   "categories": "hep-th",
+   "abstract": "In this paper, we canonically quantize the worldsheet CFT of the uncharged $\\frac{SL(2,\\mathbb{R})}{U(1)}$ and the charged $\\frac{SL(2,\\mathbb{R})\\times U(1)_x}{U(1)}$ 2D black holes in Euclidean and Lorentzian signatures. In Lorentzian signature, we identify a window of discrete states, which we interpret as horizon-trapped, which closes at the black hole/string transition threshold $k=3$. Using an $O(2,2)$ solution-generating map, we construct the full $1/k$-corrected charged background, explaining the charge independence of the asymptotic winding tachyon mass. Re-examining the extremal limit, we observe that the threshold $k=3$ remains visible within the AdS$_2$ throat, where the linear dilaton region is absent. Finally, mapping the extremal coset to the self-dual orbifold of $\\text{AdS}_3$ allows us to reproduce the classical extremal entropy via Cardy's formula and recover the Schwarzian correction slightly away from extremality."
+  },
+  {
+   "id": "2612.03284",
+   "title": "Gravitational production of a spectator scalar and pair-number Krylov complexity across prescribed inflationary exits",
+   "authors": "Tao Li , Hai-Bing Fu , Lei-Hua Liu",
+   "categories": "hep-th, gr-qc",
+   "abstract": "We study a massive spectator scalar across the end of inflation, an oscillatory preheating interval, and a radiation-like continuation. The main background is a prescribed curvature-scalar \\(f(R,\\phi)\\) history. A prescribed vacuum \\(F(R)\\) history provides a reference. We use the same spectator action and initial vacuum in both backgrounds. One calculation evolves the Bogoliubov coefficients and gives the mode occupation \\(n^{(B)}_{\\mathsf M,k}=|\\beta_{\\mathsf M,k}|^2\\). A separate calculation evolves a two-mode squeezed state and gives the pair-number Krylov complexity \\(C_{\\mathsf M,k}=\\sinh^2r^{(S)}_{\\mathsf M,k}\\). Both routes show growth near the inflationary exit, phase-sensitive oscillations during preheating, and slower evolution on the radiation-like continuation. The selected mode has a larger late response in the curvature-scalar benchmark. We also integrate the independently computed spectra over the same finite interval in dimensionless momentum. The independently computed finite-band integrals agree numerically in both prescribed backgrounds. Their maximum absolute differences over the plotted histories are $1.69\\times10^{-14}$ for $f(R,\\phi)$ and $1.71\\times10^{-15}$ for $F(R)$. The late-time curves form finite-band plateaus on the displayed interval. For the same exact vacuum Gaussian state and mode basis, their parametrizations obey \\(C_{\\mathsf M,k}=n^{(B)}_{\\mathsf M,k}\\). A stable out spectrum supplies the input for a comoving particle number. For a stable species, that number and the radiation entropy determine a yield and a relic-density parameter. Energy transfer from a decaying species instead enters the radiation density. For the same vacuum Gaussian state and mode basis, a full out spectrum of pair-number Krylov complexity can be mapped to the particle spectrum that enters a relic-abundance or radiation-energy calculation."
+  },
+  {
+   "id": "2612.03421",
+   "title": "Observational effects of the $S^2\\times S^2$ saddle",
+   "authors": "Shradha Ramakrishnan , Ben Freivogel",
+   "categories": "hep-th, gr-qc",
+   "abstract": "The initial conditions of our universe may leave observable imprints on cosmological correlation functions, particularly at the largest scales. Motivated by the Hartle-Hawking no-boundary proposal, we investigate the consequences of an initial Nariai geometry, whose Euclidean continuation is $S^2\\times S^2$, evolving into an asymptotically four-dimensional de Sitter spacetime. We compute the two-point function of a massless probe scalar field and find that the resulting late-time two-point function retains information about the initial Nariai geometry, despite the subsequent evolution towards $dS_4$. We find subleading anisotropic corrections to the standard de Sitter correlator and distinguish between the contributions arising from scalar field fluctuations and those associated with the initial spatial geometry. In particular, the latter induces a geometric quadrupole that dominates over the inflaton-induced corrections, allowing us to constrain the duration of inflation required to suppress the initial anisotropies. We briefly discuss scenarios involving other light fields, particularly the axion, and their potential imprints on cosmological observables."
+  },
+  {
+   "id": "2612.03690",
+   "title": "Liouville theory on arbitrary surfaces and Virasoro crossing kernels",
+   "authors": "Scott Collier , Lorenz Eberhardt , Victor A. Rodriguez",
+   "categories": "hep-th",
+   "abstract": "We give a systematic treatment of Liouville CFT on arbitrary surfaces, possibly with conformal boundaries or non-orientable, and elucidate the connection between its boundary conformal field theory (BCFT) data and the crossing kernels of Virasoro conformal blocks. Expanding correlation functions in conformal blocks associated with the orientation double cover, we explain how a subset of the sewing constraints determines the BCFT data in terms of the bulk data and the disk one-point functions. For the FZZT family of conformal boundaries, we show that each elementary piece of BCFT data is then given in terms of a Virasoro crossing kernel. This formulation allows us to prove the crossing symmetry of Liouville theory on orientable surfaces with FZZT boundaries, by showing that the remaining sewing constraints are consequences of the Moore-Seiberg consistency conditions obeyed by the kernels. We extract the BCFT data for ZZ boundaries from the FZZT crossing equations by taking careful limits of both the crossing kernels and the conformal blocks, obtaining expressions in terms of crossing kernels of degenerate representations. Finally, we show that Liouville correlators on surfaces with boundaries and/or crosscaps are naturally computed by Virasoro TQFT partition functions of Wilson line networks in a three-manifold whose boundary is the orientation double cover."
+  },
+  {
+   "id": "2612.03710",
+   "title": "Geometric Duality and Incremental Variational Principles for Thermodynamic Transport",
+   "authors": "Mostafa Rostampour",
+   "categories": "hep-th, math-ph, math.DG",
+   "abstract": "We develop a local contact-geometric variational framework connecting scale-reduced thermodynamic Hessian geometry with incremental transport functionals. For a degree-one homogeneous generating potential, a strict contact shear maps the constitutive Legendrian graph to the zero section. In the sheared Darboux chart, the cotangent lift of radial scaling admits a regular zero-momentum contact reduction (a potential-shifted radial momentum in the original coordinates) identifying each fixed-scale slice with a reduced Legendrian submanifold. Whenever the reduced Hessian-derived metric is positive definite, the unique compatible completion adapted to the vertical Darboux polarization induces the inverse reduced metric on the complementary vertical Lagrangian. At a normalized frozen separable state, this vertical duality recasts the Tisza--Onsager functional of Magnenet and Schmittbuhl as an orthogonal-projection problem. In the separable ($C=0$) no-flux regime under uniform convexity, replacing the frozen equilibrium block by the Legendre-dual Bregman divergence yields a nonlinear implicit scheme with exact conservation, discrete entropy production, and geometric convergence to homogeneous equilibrium, verified on a one-dimensional cell-centred finite-volume benchmark. For nonseparable couplings ($C\\ne0$), Schur-complement block inversion yields coercive $H^1$ variational problems and coupled Euler--Lagrange equations, tested on a synthetic two-channel benchmark by collocation and P1 finite elements under Dirichlet and pure natural Neumann conditions. The correspondence is local; material-specific constitutive identification and discrete entropy inequalities for coupled ($C\\ne0$) or boundary-driven evolutions remain open."
+  },
+  {
+   "id": "2612.04022",
+   "title": "From Light-Ray Supersymmetry to $\\mathcal{L}_Λw_{1+\\infty}$ Algebras",
+   "authors": "Dhruva K.S",
+   "categories": "hep-th, gr-qc, math-ph",
+   "abstract": "We show that three-dimensional $\\mathcal{N}=1,2$ interacting superconformal field theories in which the lowest twist operators are the identity and the stress tensor multiplet, contain a supersymmetric $\\mathcal{L}_{\\Lambda}w_{1+\\infty}$ algebra. It includes the global superconformal algebra as a subalgebra and is generated by the supersymmetric light ray operator defined in [ 2609.39691 ] whose anticommutator is the averaged null energy operator, together with its superconformal descendants and their graded commutators. This analysis provides the supersymmetric completion of the construction by Strominger and Wei presented in [ 2603.26459 ]. We then show at first order in perturbation theory in a cosmological constant expansion of the AdS String theory Virasoro-Shapiro amplitude, that this algebra is realized by the conformally soft modes of the positive helicity graviton multiplet. Finally, as an application of this construction, we derive an infinite set of positivity conditions, one of which coincides with the averaged null energy condition."
+  },
+  {
+   "id": "2612.04032",
+   "title": "Hadrons without quarks",
+   "authors": "A. D. Alhaidari , Ahmed Jellal",
+   "categories": "hep-th, math-ph, quant-ph",
+   "abstract": "Quarks have never been observed in isolation, yet the standard description of hadrons rests on quarks, gluons, color charge, and the machinery of QCD. Here we show that hadrons can be described with none of that. Within the recently proposed structure-inclusive algebraic formulation of quantum field theory (SAQFT), a particle is faithfully represented by a set of orthogonal polynomials in the energy, called the \"spectral polynomials\". The internal structure of a particle is carried by the discrete \"mass points\" in the polynomials' spectrum, although this mathematical term does not imply the existence of a corresponding physical mass. Thus, a hadron is an elementary field consisting of spectral modes with a mix of continuous and discrete parts. Consequently, to describe hadrons there is no need to postulate constituent particles like quarks; mass points will do the job. What is required is just to come up with a scheme within SAQFT in which a collision can change the number of mass points in the discrete spectrum of the associated spectral polynomials. We do that using a non-perturbative algebraic scheme built on a conventional Yukawa-type interaction Lagrangian. We apply the scheme to a hypothetical but physically relevant model in which a baryon-antibaryon pair annihilates into a neutral scalar meson. For spectral polynomials, we use the continuous dual Hahn orthogonal polynomials with three and two mass points, respectively. The framework is inherently free of divergences and opens a concrete, testable route to the structure of hadrons."
+  },
+  {
+   "id": "2612.04067",
+   "title": "Quantum spacetime signatures in neutrino oscillation phases",
+   "authors": "Michele Arzano , Miriam Cozzolino , Antonio Del Prete , Paolo Palumbo , Marco Refuto",
+   "categories": "hep-th, gr-qc, hep-ph",
+   "abstract": "We derive a coherent shift of the neutrino oscillation phase arising from noncommutative deformations of spacetime symmetries. We focus on the $\\kappa$-Poincaré algebra, and show how the effect arises from a modified action of time and space translations on the neutrino density matrix in which the evolution remains unitary. The phase shift induces distinctive phenomenological signatures, including a breaking of the standard $L/E$ scaling, an apparent energy dependence of the inferred neutrino mass-squared difference and a calculable displacement of the oscillation nodes. We use the KamLAND reactor data to estimate the sensitivity to the deformation scale $E_{\\rm QG}$ and discuss the prospects for a complementary test with solar-neutrino data from Super-Kamiokande IV."
+  },
+  {
+   "id": "2612.04184",
+   "title": "A Single-Term Recursion for MHV Gravity Amplitudes",
+   "authors": "Freddy Cachazo , Hannah Day",
+   "categories": "hep-th",
+   "abstract": "We present a single-term recursion relation for tree-level MHV graviton amplitudes. It is obtained from a BCFW-like deformation, analogous to the one that constructs MHV Yang--Mills amplitudes from inverse-soft factors, in which the antiholomorphic spinors of all remaining particles are shifted along a direction that tames the large $z$ behavior. The direction is chosen so that the deformation acts on Hodges' matrix as a row operation, and the recursion is one step of Gaussian elimination. Comparing the exponentiated soft operator associated with this recursion with the one associated with Hodges' earlier recursion, we find an infinite family of differential operators, the central moments of the soft shift operators, that annihilate MHV amplitudes. We also apply the construction to single-trace Einstein--Yang--Mills amplitudes."
+  },
+  {
+   "id": "2612.04211",
+   "title": "The Exact M5-brane Superconformal Index",
+   "authors": "Mathew Bullimore , Rishi Mouland",
+   "categories": "hep-th",
+   "abstract": "The superconformal index of the six-dimensional $(2,0)$ theory on $N$ M5-branes has been evaluated only in special limits, or to low orders. We propose an exact formula for it, for every $N$ and generic fugacities: a single explicit sum over $N$ nested Young diagrams, with no integral left to do. It is motivated by a circle reduction to five-dimensional Yang-Mills theory in which, we argue, a Nahm pole freezes the Coulomb branch parameters. We prove the formula for $N=1$, prove its supergravity limit and several others for every $N$, and check its symmetries and its decomposition into superconformal multiplets to high order. From it we derive an exact expansion that we conjecture is the single giant graviton expansion, and conjecture explicit formulae for every term of the double expansion, as counts in the Donaldson-Thomas and stable-pairs theory of $\\mathbb{C}^3$. Combined with the five-sphere integral, it leads us to conjecture, and test numerically, that in the regime in which AdS$_7$ black holes dominate, the $1/N$ expansion of the logarithm of the index stops at order $N^0$, with a matching formula to all orders in the Cardy limit. Details are given in three companion papers."
+  },
+  {
+   "id": "2612.04212",
+   "title": "The Exact M5-brane Index I: Instanton Formula",
+   "authors": "Mathew Bullimore , Rishi Mouland",
+   "categories": "hep-th",
+   "abstract": "We propose an exact formula for the superconformal index on $S^1\\times S^5$ of the 6d $\\mathcal{N}=(2,0)$ theory on $N$ M5-branes, that is the theory of type $A_{N-1}$ together with a free tensor multiplet, for every $N$ and generic fugacities. The formula is an elementary prefactor times a sum over sequences of $N$ nested Young diagrams, each weighted by an explicit rational function of the fugacities. It involves no Coulomb branch integral and no sum over fluxes. The sum is the instanton part of the partition function of the 5d $\\mathcal{N}=1^*$ $U(N)$ theory at a single point of its Coulomb branch. The formula is a conjecture. We motivate it by a physical argument, with one step open: the $(2,0)$ theory is reduced on a circle that shrinks on a codimension-two locus, where a principal Nahm pole fixes the Coulomb branch parameters. We prove the formula for $N=1$. We prove that it reproduces the supergravity index on AdS$_7\\times S^4$ as $N\\to\\infty$ and, for every $N$, three of the six chiral algebra limits and three of the six twisted limits; the other three of each are checked at small $N$. For $N\\le 5$ it agrees to high order with the known single-giant terms of the giant graviton expansion, and, under further assumptions, a bootstrap of the multi-giant terms extends the agreement. It passes direct tests of the $S_3\\times\\mathbb{Z}_2$ symmetry of the index, most of which is hidden in the formula, for $N\\le 4$. For $N\\le 8$ it decomposes to high order into superconformal multiplets, which tests the symmetry again."
+  },
+  {
+   "id": "2612.04219",
+   "title": "v-branes -- vortex-like pre-geometric string theory",
+   "authors": "G.E. Volovik",
+   "categories": "hep-th, gr-qc",
+   "abstract": "The Akama-Diakonov-Wetterich pregeometry, the Rasetti-Regge dynamics of vortex lines in superfluids and the Hawking 4-form field strength suggest the vortex-like pre-geometric string theory in terms of the differential forms."
+  },
+  {
+   "id": "2612.04224",
+   "title": "More on the handle-disk wormhole",
+   "authors": "Douglas Stanford , Zhenbin Yang",
+   "categories": "hep-th",
+   "abstract": "The handle-disk is a 2d topology of genus one with a single $S^1$ boundary. It has had two applications in quantum black hole physics. First, Saad showed that it gives a non-decaying contribution to late time thermal correlation functions in JT gravity. Second, it was proposed to mediate a process in which a smooth horizon can tunnel to a firewall. In this paper we comment on both applications. We explain the classical solution underlying Saad's computation, which makes it possible to generalize beyond JT and to explore corrections due to matter fluctuations. We interpret these as corrections to the eigenstate thermalization hypothesis. We discuss subtleties with the firewall tunneling interpretation. In particular, we show that the spatial slice picked out by the Penington-Witten min-cut prescription does not tunnel to a firewall. We make some further comments on min-cut and on the challenge of defining the infalling observer."
+  },
+  {
+   "id": "2612.04246",
+   "title": "Cubic Love numbers of Schwarzschild black holes: symmetry and general multipoles",
+   "authors": "Julio Parra-Martinez , Alessandro Podo",
+   "categories": "hep-th, gr-qc",
+   "abstract": "Schwarzschild black holes have zero static Love numbers at linear and quadratic order and a spurionic symmetry of the time-independent sector of General Relativity explains their naturalness and the absence of running. If in addition the response is analytic in the mass around $M=0$, the same argument implies their vanishing. A nonzero cubic Love number was recently reported for pure octupolar ($\\ell=3$) tides, at 15th post-Newtonian (PN) order, and attributed to a breaking of the symmetry by the imposed boundary condition: regularity at the horizon. We show that the symmetry is not broken by the boundary condition, which is mapped to itself. Instead, the boundary condition can be non-analytic in $M$, which leads to non-vanishing Love numbers compatible with the symmetry. We discuss how the selection rules explain why such an effect can enter only starting from cubic order. Furthermore, exploiting the symmetry, we are able to reduce the computation of this response to a single integral of the cubic source over the black-hole interior, which we are able to evaluate in closed form for general multipoles. This confirms the 15PN result and extends it to general cubic Love numbers in the electric sector, including the three leading operators coupling two $\\ell=2$ and two $\\ell=3$ fields, which enter at 13PN. Interestingly, these leading tides have a non-generic perfect-square structure, with positive coefficient. All cubic Love numbers not forced to vanish by axisymmetry are nonzero and of natural size."
+  },
+  {
+   "id": "2612.04252",
+   "title": "Null infinity as an expanding horizon: symmetry groups and the comparison with physical null hypersurfaces",
+   "authors": "Antoine Rignon-Bret , Simone Speziale",
+   "categories": "hep-th, gr-qc",
+   "abstract": "We consider null infinity in the general case of a time-dependent conformal completion, which makes it an expanding horizon, and describe the special case that makes it an inverted Rindler horizon. We review various asymptotic symmetry groups that have been proposed, and show how to derive them in a systematic way from a hierarchy of boundary conditions, or equivalently, of universal structures. As a new result, we give the definition and explicit expressions of the gBMS and BMSW groups in time-dependent conformal completions. We then compare the symmetry groups of null infinity with the ones found for null hypersurfaces at finite distance, and explain the similarities, in spite of the different dynamics and universal structures. For the special case of linear perturbations around Kerr, we provide a general flux formula relating the change of BMS charges to the dynamical entropy of the perturbed horizon. Finally, we introduce a new symmetry group at null infinity whose universal structure describes rest-frame Bondi spheres (RBS), relevant to asymptotically flat spacetimes that satisfy a certain late-time stationarity condition, and to the study of generalised angular momentum with Diff(S) super-rotations."
+  },
+  {
+   "id": "2612.04265",
+   "title": "MSW invariants for a determinantal Calabi-Yau threefold",
+   "authors": "Joseph McGovern , Emanuel Scheidegger",
+   "categories": "hep-th",
+   "abstract": "We compute a modular generating series of Abelian D4D2D0 indices for a determinantal Calabi-Yau threefold, for which the mirror Picard-Fuchs operator is non-hypergeometric. We make several checks on the modularity predictions. In order to reach a high enough genus in the explicit Gopakumar-Vafa expansion, we must incorporate boundary data associated to the operator's second point of Maximal Unipotent Monodromy. To obtain this boundary data, we associate to this second MUM point a singular double cover of a singular Fano threefold, which can be treated along the lines of recent developments for topological strings probing noncommutative resolutions."
+  },
+  {
+   "id": "2612.04290",
+   "title": "Discrete Symmetry Resolved Spectral Universality at Large Spin",
+   "authors": "Indranil Dey",
+   "categories": "hep-th, math-ph",
+   "abstract": "We study the large spin spectrum of bosonic unitary 2d CFTs at fixed $c>1$ with a discrete spectrum, a unique normalizable vacuum and faithful discrete finite global symmetries, assuming strictly positive non-vacuum twist gaps in all defect sectors, including the untwisted sector. For invertible non-anomalous, anomalous, and non-invertible symmetries, we show that the spectral density of spin-$J$ Virasoro primaries in each symmetry-resolved sector exhibits a universal Cardy-like asymptotic behaviour at large spin scaling as $\\frac{1}{\\sqrt{2J}}\\exp\\left(4\\pi\\sqrt{\\frac{(c-1)J}{24}}\\right)$ with a sector and central charge dependent prefactor, while smeared against a half-twist window $[h_*-\\lambda,h_*+\\lambda]$ that lies at or above $(c-1)/24$. The width of the twist window may shrink to order $J^{-1/4+\\epsilon}$ for any fixed $0<\\epsilon<1/4$. The asymptotic number of large spin Virasoro primary states also exhibits universal Cardy-like behaviour and vanishing maximal spacing between two adjacent states in every symmetry resolved sector. The twist gaps in all symmetry-resolved and defect sectors for the three types of symmetries considered are proved to be bounded above by $(c-1)/12$."
+  },
+  {
+   "id": "2612.04305",
+   "title": "Monodromy defects, anomalies, and spontaneous symmetry breaking",
+   "authors": "Philip Boyle Smith , Marco Caramanti , Gabriel Cuomo , Michele Tortora , Yifan Wang",
+   "categories": "hep-th, cond-mat.str-el",
+   "abstract": "Monodromy defects are defects along which open topological symmetry operators end, and are ubiquitous in statistical and quantum systems. 't Hooft anomalies constrain the realization of symmetries on monodromy defects and, in particular, can force their spontaneous breaking. We analyze in detail the implications of global anomalies in $3d$, particularly the time-reversal anomaly of Majorana fermions on the fermion parity twist defect, and test our findings in controlled models including free fermions and the Gross-Neveu fixed point at large $N$. For eight Majorana fermions, we show that symmetry breaking leads to exotic scattering off the defect, with outgoing excitations belonging to a twisted sector, as in the monopole scattering puzzle. Upon reducing on the transverse circle, the Maldacena-Ludwig boundary condition realizes this process. We also discuss applications to defects in QED$_3$-matter theories and QCD$_4$ with massless fermions. Finally, we argue that certain recently introduced crosscap defects can be interpreted as endpoints of fermion-parity monodromy lines and carry fractional spin determined by the anomaly in three dimensions."
+  },
+  {
+   "id": "2612.04341",
+   "title": "Polarization Lifetime Reversals for Massive Vector Fields near Extremal Kerr Black Holes",
+   "authors": "Peng Yang , Masataka Matsumoto , Xian-Hui Ge , Kilar Zhang",
+   "categories": "hep-th, astro-ph.HE, gr-qc, hep-ph, math-ph",
+   "abstract": "The two corotating vector dipole fundamentals of a massive Proca field on a Kerr black hole exchange their lifetime ordering infinitely often as extremality is approached for $M\\mu=0.1$ and $0.2$, first near $a/M=0.996$. Building upon our prior studies of the extended Heun equations, we derive a Seiberg--Witten connection formula for all three polarizations. Near extremality its instanton expansion organizes the corrections in powers of the Hawking temperature, fixing the first reversal, and its prepotential yields the reflection residues. Combining its two fusion channels, the same formula gives the superradiant bound states."
+  }
+ ]
+}

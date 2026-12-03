@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-03",
+  "datestr": "2026년 12월 3일 (목)",
+  "file": "briefs/2026-12-03.html",
+  "count": 40,
+  "preview": [
+   "A supergravity perspective on radial cutoff in $\\mathrm{AdS}_3$",
+   "A KSW Bound on Quantum Field Theory in de Sitter",
+   "The Magnetic Weak Gravity Conjecture from the Gravitational Path Integral"
+  ]
+ },
+ {
   "date": "2026-12-02",
   "datestr": "2026년 12월 2일 (수)",
   "file": "briefs/2026-12-02.html",
