@@ -1,0 +1,182 @@
+{
+ "date": "2026-12-10",
+ "source": "list/new",
+ "count": 25,
+ "papers": [
+  {
+   "id": "2612.13822",
+   "title": "Opening the Black Box of Feynman Integral Reduction",
+   "authors": "Ziwen Wang , Li Lin Yang",
+   "categories": "hep-th, hep-ph",
+   "abstract": "We uncover a new mathematical structure for Feynman integral reduction based on the critical-point quotient ring. It provides a constructive route to ``good bases'' in which the reduction coefficients take a simpler form. It also organizes these coefficients recursively, making their extensive shared structure explicit. We demonstrate substantial gains in computational efficiency on state-of-the-art multiloop reduction problems. We believe this approach will enable new results in collider phenomenology and deepen our understanding of scattering amplitudes."
+  },
+  {
+   "id": "2612.13826",
+   "title": "Bootstrapping the leading scalar bispectrum from flat-space amplitudes in Horndeski power-law inflation",
+   "authors": "Yulia A. Ageeva , Maxim A. Stepanov",
+   "categories": "hep-th, gr-qc, hep-ph",
+   "abstract": "To what extent can primordial non-Gaussianity be reconstructed from flat-space scattering amplitudes? We address this question within the boostless cosmological bootstrap for power-law inflation in cubic Horndeski gravity. Although the leading total-energy singularity and soft consistency relations do not generally determine the bispectrum uniquely, we show that the background dynamics isolate a single cubic interaction enhanced in the small-sound-speed regime. Its derivative structure fixes the momentum dependence, while a single flat-space amplitude determines the overall normalization. The EFT analysis singles out a unique enhanced momentum structure, whose coefficient is subsequently fixed by the flat-space amplitude limit. This allows us to reconstruct the leading scalar bispectrum without evaluating the full set of cosmological time integrals. Our predictions agree with existing direct calculations, illustrating how effective field theory and the cosmological bootstrap can jointly constrain primordial non-Gaussianity beyond the total-energy limit."
+  },
+  {
+   "id": "2612.13840",
+   "title": "Scalar-fermion correlators across dimensions",
+   "authors": "Julien Barrat , Ilija Burić , Philine van Vliet , Volker Schomerus",
+   "categories": "hep-th",
+   "abstract": "Conformal field theories with interacting scalars and fermions describe a variety of critical phenomena, and the $\\varepsilon$-expansion provides a systematic way to study them across dimensions. The conformal block expansion separates dynamical data, i.e., scaling dimensions and OPE coefficients, from kinematics fixed by conformal symmetry. Extracting these data from correlation functions in the $\\varepsilon$-expansion therefore requires conformal blocks across dimensions. For four-point functions of two scalars and two fermions, we construct such blocks from Casimir equations whose coefficients, eigenvalues and boundary conditions depend analytically on the dimension $d$. In the fermion--antifermion channel, they reduce to scalar blocks in $d$ and $d+2$ dimensions, while in the fermion--scalar channel we construct their radial expansions. As an application, we compute the mixed four-point function in the Gross--Neveu--Yukawa model with $N_f$ four-component fermions at the Wilson--Fisher--Yukawa fixed point in $d=4-\\varepsilon$ through $\\mathrm{O}(\\varepsilon^2)$ and expand it in these blocks in both channels. This tests the continued blocks against independently computed results and yields new CFT data, including closed-form leading-twist OPE data for bosonic and fermionic exchanged operators and the coefficients of the two lowest scalars in the fermion--antifermion OPE. Combining these with the scalar four-point function and with stress-tensor Ward identities, we determine individual spin-two OPE coefficients. At $N_f=1/4$, the data are consistent with the $\\mathcal{N}=1$ super-Ising model in $d=3$: through $\\mathrm{O}(\\varepsilon^2)$, the supercurrent remains conserved and OPE coefficients obey continued supersymmetric relations, while bosonic and fermionic leading-twist operators pair into supermultiplets at one loop."
+  },
+  {
+   "id": "2612.13855",
+   "title": "Bounds on the Asymptotic Growth of Field Spaces",
+   "authors": "Naomi Gendler , Damian van de Heisteeg , David H. Wu",
+   "categories": "hep-th",
+   "abstract": "It has been proposed that volumes of finite regions in string theory moduli spaces grow as power laws in the radii of the regions. Using the emergent string conjecture, we argue that in $d$-dimensional theories with sufficient supersymmetry this power is no greater than $11-d$. We demonstrate this growth explicitly in a variety of settings, such as F-theory and M-theory Calabi--Yau threefold compactifications. In the resulting theories, the proposed bound is greatly undersaturated: when the volume of a given sector diverges, it grows at most quadratically. We compute these volume growths implementing numerical volume estimators adapted for use in field spaces with $h^{1,1}\\leq 4$. For geometries with finitely generated moduli spaces, we show that for Kähler bases in 6d F-theory compactifications the volume must be finite for $h^{1,1} \\geq 3$, while for Calabi--Yau threefolds the volume grows at most linearly for $h^{1,1} \\geq 4$ and must be finite for $h^{1,1} \\geq 21$"
+  },
+  {
+   "id": "2612.13909",
+   "title": "Spinor-Valued Measure on Punctured Supermoduli",
+   "authors": "Ron Donagi",
+   "categories": "hep-th, math.AG",
+   "abstract": "We construct a geometric measure for smooth super Riemann surfaces with Ramond and Neveu-Schwarz punctures, whenever the underlying bosonic marked curve is stable. It is holomorphic on the moduli of pairs of super Riemann surfaces with a symplectic matching of their integral homologies. The spin structures and the assignment of NS or Ramond type to each label on the two sides are independent. Ramond punctures carry spacetime spinor coefficients. Undecorated NS markings contribute inverse insertion lines, to be paired with external data. Ramond derivative constraints define perfect matter complexes. Pairing their reduced- constant parts through ordinary topological cohomology produces a shifted cone. For equal total quotient charges, this cone has a local presentation by purely odd bundles of equal rank; its determinant defines a section that is holomorphic everywhere, including at fermion-cohomology jump loci. Matching ordinary periods on the good locus produces a maximal isotropic subbundle of the combined Ramond residue space. A comparison of complexes identifies quotient determinants with the complementary minors of the top exterior tensor. The equal-charge completion is Spin(10)-invariant: it satisfies the full spacetime spin Ward identities, including odd moduli directions. The Ward identities preserve each choice of puncture chiralities. Restricting the construction to the separately balanced sector is insufficient: in a genus-two counterexample we find a nonzero quartic Ward obstruction. We also treat unequal Ramond counts by matching charges relative to their chiral zero-mode values. The coefficients remain regular on the full cover, and the Ward identities hold on components with dense joint good locus."
+  },
+  {
+   "id": "2612.13929",
+   "title": "Holographic Krylov Complexity in Taub--NUT--AdS$_4$: Particle and String Probes",
+   "authors": "Mohd Aariyan Khan , Jitendra Pal",
+   "categories": "hep-th",
+   "abstract": "We study holographic Krylov complexity for a massive particle and a closed string falling toward a Taub--NUT--AdS$_4$ black hole. We adopt the proposal $\\dot C=P_\\rho$, where $P_\\rho$ is the magnitude of the proper momentum associated with radial and polar motion. With zero radial and polar velocities at release, $C$ initially grows quadratically for both probes. For the reflected releases studied at nonzero NUT charge, the particle nearer the Misner string initially gains momentum faster. At finite axial momentum it retains its lead in accumulated complexity even as the rates cross. At zero axial momentum the farther particle overtakes it. Of two strings released with equal energy, the farther string falls directly inward and the nearer one turns outward before resuming infall. Polar motion sustains growth at a radial turn, and the rate remains finite through string collapse. Near the horizon both probe rates grow as $e^{2\\pi T_H t}$, where $T_H$ is the Hawking temperature. Their ratio approaches a constant set by the probe energies and their paths to the horizon."
+  },
+  {
+   "id": "2612.13937",
+   "title": "(Non-)Invertible Surfaces Under Gauging and Across Proliferation Transitions",
+   "authors": "Matthew Buican , Okasha Uddin",
+   "categories": "hep-th, cond-mat.str-el, math-ph",
+   "abstract": "We study two closely related problems in $2+1$d QFT: the mapping of (non-)invertible surfaces under 1-form symmetry gauging and the fate of these surfaces across proliferation transitions. Building on known results, we argue that, in certain classes of theories, 1-form symmetry gauging maps a given surface to images labelled by the allowed 1-form symmetry gaugings in the $1+1$d defect theory and their direct sums. We derive these results from the more general perspective of orbifold completion and show that gaugings of our type form a particularly \"computable\" class of orbifold completions. We then study proliferation transitions on the lattice and in the continuum, concentrating on theories describing the Ising$^*$ transition between the toric code and the gauged ferromagnet. Our main focus is on configurations involving the electric condensation surface, $\\mathcal{S}_e$ (whose spatial slice is sometimes referred to as the \"Cheshire string\"). We argue that the images of $\\mathcal{S}_e$ under gauging that are symmetric under the dual $\\mathbb{Z}_2$ 0-form symmetry agree with the corresponding images across the proliferation transition only if the defect couplings preserve a symmetry that organizes the vacua into a single orbit. Since the proliferated phase does not enforce this symmetry, defects generically give rise to different images. We also contrast lattice and continuum UV defects that flow to $\\mathcal{S}_e$ and are condensation surfaces at short distances with those that only flow to condensation surfaces at long distances."
+  },
+  {
+   "id": "2612.13978",
+   "title": "A string-theoretic origin of ModMax",
+   "authors": "Naoto Kan , Soichiro Shimamori , Kentaroh Yoshida",
+   "categories": "hep-th, gr-qc",
+   "abstract": "ModMax theory is the maximally symmetric nonlinear extension of Maxwell theory that preserves conformal symmetry and electric-magnetic duality. Existing studies have predominantly followed bottom-up approaches, while an explicit top-down realization in string theory has remained elusive. In this work, we develop such a top-down scenario by constructing a classical realization of ModMax electrodynamics explicitly from an anti-D3-brane probe in a local warped type IIB flux background of the type introduced by Giddings, Kachru and Polchinski. The object of interest here is the gauge theory on the worldvolume of the probe. We show that there is a regime in which the approximations made in deriving this gauge theory are controlled. In this regime the theory reduces to ModMax, and the background axion-dilaton field gives a geometric interpretation of the deformation parameter. We also relate classical electric-magnetic duality to a combined symmetry of the probe and the underlying IIB background. The construction is a step toward a string-theoretic UV completion of ModMax electrodynamics."
+  },
+  {
+   "id": "2612.14135",
+   "title": "Integrable Systems, the Geometry of Bethe Equations, and the Superconformal Index",
+   "authors": "Mario De Marco , Michele Graffeo , Andrea Zanetti",
+   "categories": "hep-th",
+   "abstract": "We develop a general approach to recast the Bethe equations (BAEs) as polynomial equations, which provides a novel efficient way of solving them. We first apply such framework to SU(N) $\\mathcal{N} = 4$ SYM clarifying the correspondence between solutions of the BAEs and vacua of Calogero Moser integrable systems. We also explicitly solve the BAEs of $\\mathrm{SU} (4)$ $\\mathcal{N} = 4$, showing, under mild assumptions, the existence of three irreducible branches of solutions, and comment on the case $N$=5. As a byproduct, we geometrically interpret the BAEs as configurations of lines intersecting an elliptic curve. At last, we investigate more generally the connection between Bethe equations and integrable systems arising from the Seiberg-Witten description of $\\mathcal{N} =2$ theories. Furthermore, we find \\textit{all} the BAE solutions of the necklace $\\mathbb{C}^2/\\mathbb {Z}_2\\times\\mathbb {C}$ theory, relating a new continuous branch to the massless vacua of spin Calogero Moser systems. Similarly, for $\\mathcal{N} = 2$ $\\mathrm{SU}(2)$ SQCD, we relate the Bethe equations to the six vacua of the Gaudin model, equivalent to the $BC_1$ Inozemtsev system."
+  },
+  {
+   "id": "2612.14269",
+   "title": "Three-point energy correlator at next-to-leading order in the collinear limit of $\\mathcal N=4$ super Yang-Mills theory",
+   "authors": "Kai Yan , Xiaoyuan Zhang",
+   "categories": "hep-th, hep-ph",
+   "abstract": "We present the first analytic result for the full shape dependence of the three-point energy correlator at next-to-leading order in the collinear limit of $\\mathcal{N}=4$ super Yang-Mills theory. The real and virtual contributions are constructed from different lightlike limits of a common correlation-function integrand. The analytic result is expressed in terms of single-valued polylogarithms of up to weight four, characterized by an eight-letter symbol alphabet, and elliptic multiple polylogarithms. The underlying elliptic geometry emerges from the integration over real radiation in overlapping splitting channels and is associated with a $\\Gamma_0(4)$ family of elliptic curves. In the squeezed limit, our results reproduce spin-three light-ray exchange and provide new data for the light-ray operator product expansion."
+  },
+  {
+   "id": "2612.14549",
+   "title": "$T\\bar{T}$ deformation of symplectic fermion",
+   "authors": "Kyung-Sun Lee , Himanshu Parihar , Junggi Yoon",
+   "categories": "hep-th",
+   "abstract": "The $T\\bar T$ deformation is well understood for unitary seed theories. We study it for the two-dimensional free symplectic fermion, a conformal field theory with $c=-2$ that is unitary only with respect to the $\\mathscr{J}$-inner product. The deforming operator is the top form in the four Grassmann derivatives. As a result the deformed action solves the $T\\bar T$ flow equation exactly and the deformed Hamiltonian truncates at quartic order. The canonical map to the energy frame is an ordinary unitary conjugation but not a $\\mathscr{J}$-unitary one. The deformed Hamiltonian is therefore Hermitian with respect to a deformed metric $\\mathscr{J}_\\lambda$ in the local frame, and its spectrum follows the universal $T\\bar T$ formula with the effective central charge $c_{\\rm eff}=1$. We compute three $c$-functions. The finite-size scaling function is exact in the coupling. Zamolodchikov's $c$-function, computed to third order, depends on the seed only through $c^2$ and acquires a logarithm at third order, which we check against the known four-point function. The hashed $c$-function of the $c_{\\rm eff}$-theorem has the fixed-point value $0$ rather than $c_{\\rm eff}$, because the $\\mathscr{J}$-even part of the stress tensor is non-local. Finally, the $sl(2,\\mathbb{R})$-invariant $\\alpha$-vacua survive the deformation kinematically but not dynamically. They are no longer closed under time evolution, their energy departs from the universal flow by a specific-heat term, the non-chiral ones are unstable for one sign of the coupling, and their local correlators are corrected at first order by a conformal reparametrization fixed by the pair correlations of the opposite chirality."
+  },
+  {
+   "id": "2612.14594",
+   "title": "Resonances of nonminimally coupled matter fields in scalar thick branes",
+   "authors": "Muhammad Taufiqur Rohman",
+   "categories": "hep-th",
+   "abstract": "We investigated resonances of several types of matter fields Kaluza-Klein (KK) modes, namely scalar, vector, and spinor fields, each of which is nonminimally coupled to gravity through the Ricci scalar R in scalar thick branes background. We consider two types of scalar thick brane especially for spinor field, because of different effective potential profiles. In the case of the scalar and vector matter fields, the effective potentials in the corresponding Schrodinger-like equations exhibit $Z_2$ symmetry along the extra dimension and have a volcano-like profile. We numerically solved the equations governing the scalar and vector KK modes by imposing initial conditions at the origin for different values of the coupling constants. Then, we calculated the corresponding relative probability as a function of mass squared. The peaks with higher probability correspond to resonant or quasi-bound states. Furthermore, the lifetime $\\tau$ of each resonant state on the brane is determined by analyzing the full width at half maximum of the corresponding resonance peak. We also investigated the dependence of the resonant states on the coupling constants by plotting $\\xi$ vs $P_{max}$ and $\\xi$ vs $m^2$ for the scalar field, as well as $\\lambda$ vs $P_{max}$ and $\\lambda$ vs $m^2$ for the vector field. In the case of the spinor field, the effective potential is asymmetric with respect to the extra dimensional coordinate and does not exhibit a volcano-like profile in model 1. Meanwhile in model 2, the asymmetric potential exhibits a volcano-like profile. We employed the transfer matrix method to investigate the resonance conditions of the spinor field on the brane. There is no resonance in model 1. In contrast, model 2 exhibits resonances, which are also influenced by the coupling constant $\\eta$. A larger $\\eta$ results in a greater number of resonances at higher energy ranges."
+  },
+  {
+   "id": "2612.14708",
+   "title": "Analytical study on uncharged non-conformal relativistic fluid in an external electromagnetic field",
+   "authors": "Chao Wu , Tingqing Zhou , Zihao Wang",
+   "categories": "hep-th",
+   "abstract": "We propose a complete analytical model of electrically neutral and non-conformal relativistic fluid in general dimensions under the influence of an external electromagnetic field. The model is built within the framework of fluid/gravity correspondence and the bulk geometry is the dimensionally reduced compactified AdS black hole with a manually introduced probe vector field. We derive exact analytical results for all second order transport coefficients related to the external electromagnetic field. The results are presented for general dimensions and exhibit a novel analytical structure."
+  },
+  {
+   "id": "2612.14801",
+   "title": "A note on conformal bootstrap for SLE and beyond",
+   "authors": "Yifei He",
+   "categories": "hep-th, cond-mat.stat-mech, math-ph",
+   "abstract": "We present a conformal bootstrap analysis of the generic boundary-bulk-boundary CFT correlation that can describe the probability density of a chordal random curve visiting the neighborhood of a bulk point, including the case of self-avoiding walk. In 2D, given the leading operator in the boundary OPE, if we require this correlation to take the special form of a single power in cross-ratio -- the underlying physical reason unknown to us -- the fractal dimension of SLE follows from the cancellations among conformal blocks. Other critical interface configurations also arise as solutions of such cancellations. This provides a new perspective on random geometry using conformal bootstrap, and hints at a new physical principle for non-unitary CFTs."
+  },
+  {
+   "id": "2612.14822",
+   "title": "Geometric and three-form responses of D0-brane bound states in Matrix theory: supersymmetry and gravitational constraints",
+   "authors": "Tetsuyuki Muramatsu",
+   "categories": "hep-th",
+   "abstract": "In Matrix theory, eleven-dimensional supergravitons and membranes are described by the same matrix degrees of freedom. We show that for any normalized physical BPS state of the undeformed matrix quantum mechanics at finite $N\\geq2$, supersymmetry exactly relates the excitation strengths of a specified geometric quadrupole and a three-form current including its fermionic term. At every positive excitation energy, the current strength is proportional to the quadrupole strength times the squared energy. The static current susceptibility is determined by the mean squared matrix radius. We develop two physical consequences. First, at any fixed finite $N$, we construct a normalizable first-order state correction that satisfies all sixteen linearized supersymmetry equations of the maximally supersymmetric pp-wave deformation, despite the continuum threshold. Within a specified two-parameter family of supercharge variations, this state-level condition selects the known relative coefficients without imposing closure of the deformed supersymmetry algebra. Second, if the fractional decrease of the current susceptibility at imaginary frequency has a large-$N$ limit obeying the gravitational infrared law, the mean squared trace-normalized matrix radius remains of order unity in 't Hooft units, while the $N^2$-rescaled radius-weighted shape fluctuations diverge. Gravitational response thus requires a departure from uniform planar scaling for these fluctuations."
+  },
+  {
+   "id": "2612.14853",
+   "title": "Mean-Field Phase Diagram of the $γ_{11}$ Model",
+   "authors": "Holger Gies , Tim Stäglich , Yunxin Ye",
+   "categories": "hep-th",
+   "abstract": "We investigate the phase diagram of an asymptotically free quantum field theory of self-interacting relativistic Luttinger fermions at finite temperature and chemical potential. The model features a fermionic condensate in vacuum inducing an imaginary mass gap for the fermions, such that the thermodynamic stability of the model is a priori unclear. Within mean-field theory, we show that the effective potential remains real and bounded from below, even though the fermionic quasi-particle energies are complex; also the Stefan-Boltzmann limit is correctly recovered at high temperatures. The $\\mathbb{Z}_2$ symmetry is restored at high temperature in a second-order transition and at large chemical potential in a first-order transition, with both lines meeting at a tricritical point. As the model is renormalizable, the phase boundaries are universal predictions in units of the single dynamically generated scale. At low temperatures, we observe a cascade of first-order transitions between different symmetry-broken phases, which arise from resonances of the complex quasi-particle energies with the fermionic Matsubara frequencies."
+  },
+  {
+   "id": "2612.14969",
+   "title": "Monodromy matrices from rod data of five-dimensional vacuum black holes",
+   "authors": "Jun-ichi Sakamoto , Shinya Tomizawa",
+   "categories": "hep-th, gr-qc",
+   "abstract": "We develop a systematic method for constructing the monodromy matrix of the Breitenlohner--Maison (BM) linear system directly from the geometric rod data of asymptotically flat, stationary and biaxisymmetric five-dimensional vacuum spacetimes. Our approach determines the monodromy matrix without requiring an explicit spacetime metric or solving the associated Riemann--Hilbert problem. By analyzing the BM linear system along the axes and horizons and its transport across rod endpoints, we derive a general formula expressing the monodromy matrix as an ordered product of nilpotent rank-one endpoint factors. These factors are determined by geometrically defined quantities, including rod vectors and lengths, horizon angular momenta and angular velocities, and gravitational fluxes. We further obtain a regular algebraic expression for singular reduction directions and establish an explicit congruence transformation relating our construction to the rational boundary data of Lucietti and Tomlinson. This relation demonstrates the equivalence of the two constructions under the stated analytic assumptions and explains the cancellation of auxiliary poles in the complete monodromy matrix. Applying our method to the Myers--Perry black hole and the singly rotating black ring, we reproduce their monodromy matrices and show how the monodromy symmetry imposes algebraic constraints on the rod data, while the absence of conical singularities requires an additional balance condition. Our results provide a direct bridge between the geometric rod description of five-dimensional black holes and the integrable Riemann--Hilbert formulation, under explicit endpoint-transport, normalization and analytic-continuation hypotheses."
+  },
+  {
+   "id": "2612.15040",
+   "title": "Celestial Carroll Theory",
+   "authors": "Jan de Boer , Jelle Hartong , Niels A. Obers , Stefan Vandoren",
+   "categories": "hep-th",
+   "abstract": "We propose a Carrollian Lagrangian description of perturbative gravitational scattering. The theory is defined on a Carrollian manifold that is obtained by antipodally identifying past and future null infinity. Goldstone fields for supertranslations and superrotations organize the soft sector, while an interaction functional encodes hard scattering. We identify conditions on this functional that yield the tree-level soft graviton theorems as BMS Ward identities, and describe an infrared extension incorporating the universal IR divergences, Coulomb phase, and logarithmic soft theorem."
+  },
+  {
+   "id": "2612.15062",
+   "title": "Entanglement Entropy in Bosonic $\\mathrm{BCFT}_2$",
+   "authors": "Yongbin Du",
+   "categories": "hep-th",
+   "abstract": "We investigate the entanglement entropy of disjoint intervals in two-dimensional boundary conformal field theories (BCFTs) of a noncompact free massless scalar field with Dirichlet and Neumann boundary conditions. By employing the replica trick, Fourier decomposition, and doubling trick, we derive an analytical expression for the two-interval entanglement entropy in terms of determinants of period matrices. We then apply the single-interval results to the study of black hole radiation entropy in Jackiw-Teitelboim gravity with reflecting boundaries. We find that the radiation entropy saturates at late times under Dirichlet boundary conditions, whereas it exhibits logarithmic growth under Neumann boundary conditions. Nevertheless, the timescale at which the Neumann entropy becomes comparable to the black hole entropy lies parametrically beyond the Heisenberg time, suggesting that neither boundary condition leads to a compelling violation of the central dogma of black hole physics within the semiclassical regime. Finally, we compare our two-interval analytical results with numerical calculations based on the correlation matrix method in harmonic chains and find excellent agreement."
+  },
+  {
+   "id": "2612.15273",
+   "title": "Celestial Veneziano Amplitudes",
+   "authors": "Pongwit Srisangyingcharoen",
+   "categories": "hep-th",
+   "abstract": "We study the celestial counterpart of the four-point Veneziano amplitude, obtained by Mellin transforming the energies of the external massless particles. Conformal covariance and momentum conservation reduce the celestial amplitude to a single function of the real cross-ratio, which in each scattering channel is the Mellin transform of the amplitude at fixed scattering angle with respect to the squared centre-of-mass energy. Only two such energy integrals arise: a non-resonant one for the $u$-channel, and a resonant one for the $s$- and $t$-channels. We show that both are meromorphic functions of the net conformal dimension, whose simple poles are dictated by the low-energy expansion of the amplitude. In the ultraviolet, the exponential softness characteristic of string amplitudes excludes any further singularities. As a result, the celestial Veneziano amplitude is finite on the principal series. For large conformal dimension, we evaluate the integrals using a saddle-point approximation, which is governed by the Gross--Mende saddle. Finally, we derive exact representations of both integrals as convergent sums over the poles of the amplitude, weighted by incomplete gamma functions. These representations hold for arbitrary complex conformal dimensions and make the pole structure of the celestial amplitude manifest."
+  },
+  {
+   "id": "2612.15296",
+   "title": "Thermal Conformal Blocks on $S^1_β\\times S^{d-1}$: Diagonal Kinematics and Analytic Continuation",
+   "authors": "Semyon Mandrygin",
+   "categories": "hep-th",
+   "abstract": "We compute thermal one-point conformal blocks on $S^1_\\beta \\times S^{d-1}$ by relating them to four-point conformal blocks in $\\mathbb{R}^d$ restricted to the diagonal kinematics $z = \\bar{z}$. For scalar exchange and an external symmetric traceless tensor of arbitrary even spin, analytic continuation of the diagonal conformal block yields a closed-form expression in terms of a finite sum of generalized hypergeometric functions ${}_3F_2$. Moreover, we derive the thermal Casimir equations and recursion relations in the spin of the external operator at fixed exchanged dimension, which follow directly from their diagonal counterparts through a simple change of variables."
+  },
+  {
+   "id": "2612.15375",
+   "title": "On the Null-Cone Description of Gravity with Matter in Higher Dimensions",
+   "authors": "Dmitry S. Ageev",
+   "categories": "hep-th, gr-qc, math-ph",
+   "abstract": "Recently, a particularly elegant approach to the algebraic quantization of gravity in finite spacetime regions has been proposed by Chandrasekaran \\cite{Chandrasekaran2026}, based on the geometry and canonical structure of intersecting null cones. Motivated by this development, we take a step towards a generalization of the null-cone framework to gravity coupled to matter in arbitrary spacetime dimension. In the setting of Einstein gravity coupled to a nonlinear sigma model, we develop the characteristic formulation and reduced phase-space description of the coupled theory, and examine the algebra of gravitationally dressed observables. For some cases we extend the Lorentzian construction of black-hole entropy to higher dimensions, investigating the dimension dependence of logarithmic corrections and, under additional assumptions, the statistical and spectral properties of the resulting quantum ensembles."
+  },
+  {
+   "id": "2612.15385",
+   "title": "The signature of the crossing matrix controls the chaos-integrability transition in multi-species double-scaled SYK",
+   "authors": "Hao Dai , Yu-Ge Chen , Li-Guo Qin , Li-Jun Tian",
+   "categories": "hep-th",
+   "abstract": "For symmetric crossing matrices with positive couplings, the chaos-integrability transition of double-scaled SYK chords is constrained by the signature of $M$. The saddle equations follow from a convex functional exactly when $M$ is positive semidefinite, so all-ones, symmetric rank-one and semidefinite block-diagonal $M$ are trivial; a transition requires a negative eigenvalue, though the indefinite cone exceeds the wedge. It is a two-field fold: for $M=[[1,s],[s,s^2x]]$ it exists only in a window of $x$ ending at $x_*=0.2155\\pm0.002$ ($\\beta J=50$), where the jump vanishes as $\\sqrt{x_*-x}$, and ends at $s_c=0.559$ in the length direction. At $x=0$ the limit is exact: a Liouville core, algebraic endpoints, $\\kappa_c=\\sqrt{27/(8\\beta J)}$, finite latent heat. At $x>0$ the broken phase becomes a boundary layer over a free Liouville bulk; the zero-temperature boundary is computed at five values of $x$ and shows an indication of a maximum near $x\\simeq0.10$--$0.12$ ($1$--$2\\sigma$). The other sign: one negative coupling removes the saddle above a critical length, two exponentials give an $O(\\beta)$ tower, and the non-Hermitian all-ones model is protected by the collapse, its saddle becoming complex only above the fold. New physics requires new crossings, not new species."
+  },
+  {
+   "id": "2612.15406",
+   "title": "Screened massive expansion of Yang-Mills theory in first-order form",
+   "authors": "S. Martins-Filho , G. Krein",
+   "categories": "hep-th, hep-lat, hep-ph",
+   "abstract": "Yang-Mills theory has long served as a laboratory for exploring gravity. In its first-order formulation, this analogy becomes particularly structural: in both theories, the introduction of an auxiliary field reduces all self-interactions to a single momentum-independent cubic vertex. Here, we consider Yang-Mills theory, whose infrared behavior is known from lattice simulations, to test in this formulation the screened massive expansion, a nonperturbative approach that uses only perturbative tools. First, we show that renormalizing the gauge field, the ghosts and the coupling as in the second-order theory makes all Green's functions of the gauge field finite to all orders, while the auxiliary field needs no renormalization. In the screened massive expansion at one loop order, the divergent mass terms cancel, so that no mass counterterm is needed, and the gluon propagator is finite and nonzero at zero momentum, a behavior usually interpreted as the dynamical generation of a gluon mass. Moreover, we show that graphs with external auxiliary-field legs do not contribute to this screened mass, to all orders. With the mass scale $m$ fixed by the lattice data for $\\mathrm{SU}(3)$, the gluon and ghost dressing functions are well reproduced. This allows us to compute, without further parameters, the Taylor coupling and the Schwinger function, both in agreement with the lattice in the infrared. The latter shows that the gluon propagator violates reflection positivity, changing sign at $t \\simeq 1.2$ fm. Although the mass parameter $m$ differs considerably between the first- and second-order formulations, the gauge-independent poles of the gluon propagator remain close."
+  },
+  {
+   "id": "2612.15410",
+   "title": "M2-brane $S^3/\\mathbb Z_k$ instantons in mass deformed ABJM",
+   "authors": "Zihan Wang",
+   "categories": "hep-th",
+   "abstract": "We study Euclidean M2-brane instantons wrapping $S^3/\\mathbb Z_k$ in the deformed eleven-dimensional background dual to ABJM theory with a one-parameter mass deformation. The deformation lifts the zero modes that were present in the undeformed background. Its classical action and one-loop determinant reproduce one of the two diagonal world-sheet instanton sectors of the non-perturbative part of the mass-deformed grand potential. For the remaining mixed world-sheet instanton sector, we propose possible M2-brane embeddings. We expand the M2-brane action near one of the diagonal world-sheet instanton saddles to quartic order in bosonic and fermionic fluctuations, and compute the two-loop correction to the free energy for $k>2$ with deformation parameter $\\varkappa \\in(0,1)$. The bosonic-, fermionic-, and mixed-vertex contributions to the free energy cancel for all values of $\\varkappa$, which provides further evidence in support of the M2-ensemble proposal where the instanton contribution is conjectured to be one-loop exact."
+  }
+ ]
+}
