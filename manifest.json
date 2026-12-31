@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-31",
+  "datestr": "2026년 12월 31일 (목)",
+  "file": "briefs/2026-12-31.html",
+  "count": 55,
+  "preview": [
+   "Nonperturbative M--Type IA String Duality: Microscopic Black Holes and Quantum Entanglement",
+   "Thermodynamics, from magnets to black holes",
+   "Bootstrapping BFSS at finite and infinite $N$"
+  ]
+ },
+ {
   "date": "2026-12-30",
   "datestr": "2026년 12월 30일 (수)",
   "file": "briefs/2026-12-30.html",
