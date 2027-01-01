@@ -1,5 +1,16 @@
 [
  {
+  "date": "2027-01-01",
+  "datestr": "2027년 1월 1일 (금)",
+  "file": "briefs/2027-01-01.html",
+  "count": 70,
+  "preview": [
+   "The MSSM from an indecomposable crystal-quasicrystal heterotic orbifold",
+   "Categorical eigenstate thermalization",
+   "Doubly Rotating Dyonic Black Strings in the Salam-Sezgin Model"
+  ]
+ },
+ {
   "date": "2026-12-31",
   "datestr": "2026년 12월 31일 (목)",
   "file": "briefs/2026-12-31.html",
